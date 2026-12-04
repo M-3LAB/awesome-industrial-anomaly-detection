@@ -1007,6 +1007,8 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2609.07229)[[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8183.pdf)
 + VarProtoAD: Variational Prototype-Conditioned Prompting for Zero-Shot Anomaly Detection [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/3553)
 + DeMuS: Learning Decoupled Matching and Scoring for Batch Zero-Shot Industrial Anomaly Detection [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/3717)[[code]](https://github.com/evoLonation/DeMuS)
++ DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence [[arXiv 2026]](https://arxiv.org/abs/2611.41111)[[code]](https://github.com/DSBA-Lab/DecisionAD)[[project]](https://dsba-lab.github.io/DecisionAD/)
++ Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts [[T-ASE 2026]](https://doi.org/10.1109/TASE.2026.3752260)[[code]](https://github.com/DSBA-Lab/ZSAS)[[project]](https://dsba-lab.github.io/ZSAS/)
 + TokenCLIP: Token-wise Prompt Learning for Zero-shot Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2510.21171)
 + One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2601.05552)[[code]](https://github.com/gaobb/UniADet)
 ### Few-Shot AD
