@@ -97,8 +97,6 @@ A Survey on Industrial Anomalies Synthesis [[paper]](https://arxiv.org/abs/2502.
 |  Title  |   Venue  |   Date   |   Code   |   topic   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
 | ![Star](https://img.shields.io/github/stars/sgstq0811/VerdictAD-Jev-AD.svg?style=social&label=Star) <br> [**VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement**](https://arxiv.org/abs/2611.02654) <br> | arXiv | 2026 | [Github](https://github.com/sgstq0811/VerdictAD-Jev-AD) | Few-Shot, Typed Decision |
-| ![Star](https://img.shields.io/github/stars/DSBA-Lab/DecisionAD.svg?style=social&label=Star) <br> [**DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence**](https://arxiv.org/abs/2611.41111) <br> | arXiv | 2026 | [Github](https://github.com/DSBA-Lab/DecisionAD) | Zero-Shot, Training-Free, Typed Decision |
-| ![Star](https://img.shields.io/github/stars/DSBA-Lab/ZSAS.svg?style=social&label=Star) <br> [**Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts**](https://doi.org/10.1109/TASE.2026.3752260) <br> | T-ASE | 2026 | [Github](https://github.com/DSBA-Lab/ZSAS) | Zero-Shot, Text Prompts |
 | ![Star](https://img.shields.io/github/stars/hq-deng/RD4AD.svg?style=social&label=Star) <br> [**Anomaly Detection via Reverse Distillation from One-Class Embedding**](https://openaccess.thecvf.com/content/CVPR2022/html/Deng_Anomaly_Detection_via_Reverse_Distillation_From_One-Class_Embedding_CVPR_2022_paper.html) <br> | CVPR | 2022 | [Github](https://github.com/hq-deng/RD4AD) | Teacher-Student |
 | ![Star](https://img.shields.io/github/stars/guojiajeremy/Dinomaly.svg?style=social&label=Star) <br> [**Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection**](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Dinomaly_The_Less_Is_More_Philosophy_in_Multi-Class_Unsupervised_Anomaly_CVPR_2025_paper.html) <br> | CVPR | 2025 | [Github](https://github.com/guojiajeremy/Dinomaly) | Multi-Class Unified |
 | ![Star](https://img.shields.io/github/stars/guojiajeremy/Dinomaly2.svg?style=social&label=Star) <br> [**One Dinomaly2 Detect Them All: A Unified Framework for Full-Spectrum Unsupervised Anomaly Detection**](https://arxiv.org/abs/2510.17611) <br> | Arxiv | 2025 | [Github](https://github.com/guojiajeremy/Dinomaly2) | Multi-Class, Multi-View, Multi-Modal, Few-shot |
@@ -148,10 +146,33 @@ A Survey on Industrial Anomalies Synthesis [[paper]](https://arxiv.org/abs/2502.
 
 ## NeurIPS 2026
 
-+ UniDG: Unified Defect Generation via Defect-Context Editing [[NeurIPS 2026]](https://arxiv.org/abs/2604.08915)[[code]](https://github.com/RetoFan233/UniDG)
-+ Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [[NeurIPS 2026]](https://arxiv.org/abs/2609.35059)[[code]](https://github.com/VisualScienceLab-KHU/GRIM)
 + Beyond Normal References: Discriminative Few-Shot Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2605.23231)[[code]](https://github.com/mala-lab/IDEAL)
++ GATE-AD: Graph Attention Network Encoding for Few-Shot Industrial Visual Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2603.15300)[[code]](https://github.com/gthpapadopoulos/GATE-AD)
++ DART: Domain-Agnostic Residual Transfer for Generalist Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2611.08271)[[code]](https://github.com/aqeeelmirza/DART)
++ TokenCLIP: Token-wise Prompt Learning for Zero-shot Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2510.21171)
++ One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2601.05552)[[code]](https://github.com/gaobb/UniADet)
 + TED: Text-Axis Evidence Decomposition for Prompted Anomaly Localization [[NeurIPS 2026 Poster]](https://arxiv.org/abs/2609.39033)[[code]](https://github.com/barraki72268-sketch/TED-Text-Axis-Evidence-Decomposition-for-Prompted-Anomaly-Localization)
+
+
+
++ Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [[NeurIPS 2026]](https://arxiv.org/abs/2609.35059)[[code]](https://github.com/VisualScienceLab-KHU/GRIM)
++ Align3D-AD: Cross-Modal Feature Alignment and Dual-Prompt Learning for Zero-shot 3D Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2605.05850)[[code]](https://github.com/Protein111/Align3D-AD)
++ FACETS: Cross-Granularity Vision–Language Modeling for 3D Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/154063)[[code]](https://github.com/infinitr0us/FACETS)
++ An Efficient Cross-modal Feature Reconstruction Model for Multimodal Multi-class Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/153426)[[code]](https://github.com/wang1393/ECFR)
+
++ AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/153593)[[project page]](https://github.com/FisherYuuri/AirIAD)
++ Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning [[NeurIPS 2026]](https://arxiv.org/abs/2602.09850)[[code]](https://github.com/chenpeng052/Reason-IAD)
++ M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional Benchmark and Framework for Industrial Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2603.00055)[[project page]](https://github.com/Yanhui-Lee/M3-AD)
++ SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA [[NeurIPS 2026]](https://arxiv.org/abs/2612.01552)
++ EvoInspect: A Unified Self-Evolving Multi-Agent Framework for Industrial Hardware Inspection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/148609)
+
++ Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models [[NeurIPS 2026]](https://arxiv.org/abs/2605.23070)[[code]](https://github.com/ShengzheC/Flow-Mismatching)
+
++ Topology-Aware Optimal Transport for Source-Free Test-Time Adaptation in Anomaly Segmentation [[NeurIPS 2026]](https://arxiv.org/abs/2601.20333)[[code]](https://github.com/alizia369/TopoOT)
+
+
++ InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2610.15032)[[code]](https://github.com/LukaszMarcjan/InCLAD-benchmark)[[data]](https://huggingface.co/datasets/lifelonglab/inclad-benchmark)
++ UniDG: Unified Defect Generation via Defect-Context Editing [[NeurIPS 2026]](https://arxiv.org/abs/2604.08915)[[code]](https://github.com/RetoFan233/UniDG)
 
 ## ECCV 2026
 + CMDS-AD: Cross-Modal Dual-Stream Decoupling for Few-Shot Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2606.20300)[[code]](https://github.com/Junhaocai27/CMDS-AD)
@@ -693,6 +714,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + MSFlow: Multi-Scale Flow-based Framework for Unsupervised Anomaly Detection [[2024]](https://arxiv.org/abs/2308.15300)[[code]](https://github.com/cool-xuan/msflow)
 + Distribution Prototype Diffusion Learning for Open-set Supervised Anomaly Detection [[CVPR 2025]](https://arxiv.org/abs/2502.20981)[[code]](https://github.com/fuyunwang/DPDL)
 + Multi-Prototype Compactness and Boundary-Aware Synthesis for Unsupervised Anomaly Detection [[CVPR 2026]](https://cvpr.thecvf.com/virtual/2026/poster/37868)
+ + Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models [[NeurIPS 2026]](https://arxiv.org/abs/2605.23070)[[code]](https://github.com/ShengzheC/Flow-Mismatching)
 
 ### 2.1.4 Memory Bank
  + ReConPatch: Contrastive Patch Representation Learning for Industrial Anomaly Detection [[WACV 2024]](https://openaccess.thecvf.com/content/WACV2024/papers/Hyun_ReConPatch_Contrastive_Patch_Representation_Learning_for_Industrial_Anomaly_Detection_WACV_2024_paper.pdf)
@@ -761,6 +783,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + VLMDiff: Leveraging Vision-Language Models for Multi-Class Anomaly Detection with Diffusion [[2025]](https://arxiv.org/abs/2511.08173)[[code]](https://github.com/giddyyupp/VLMDiff)
 + Triad: Empowering LMM-based Anomaly Detection with Vision Expert-guided Visual Tokenizer and Manufacturing Process [[ICCV 2025]](https://arxiv.org/abs/2503.13184)[[code]](https://github.com/tzjtatata/Triad)
 + EAGLE: Expert-Augmented Attention Guidance for Tuning-Free Industrial Anomaly Detection in Multimodal Large Language Models [[2026]](https://arxiv.org/abs/2602.17419)[[code]](https://github.com/shengtun/Eagle-Anomaly-Detection)
++ SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA [[NeurIPS 2026]](https://arxiv.org/abs/2612.01552)
 
 ## 2.2 Reconstruction-Based Methods
 
@@ -986,6 +1009,8 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + DeMuS: Learning Decoupled Matching and Scoring for Batch Zero-Shot Industrial Anomaly Detection [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/3717)[[code]](https://github.com/evoLonation/DeMuS)
 + DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence [[arXiv 2026]](https://arxiv.org/abs/2611.41111)[[code]](https://github.com/DSBA-Lab/DecisionAD)[[project]](https://dsba-lab.github.io/DecisionAD/)
 + Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts [[T-ASE 2026]](https://doi.org/10.1109/TASE.2026.3752260)[[code]](https://github.com/DSBA-Lab/ZSAS)[[project]](https://dsba-lab.github.io/ZSAS/)
++ TokenCLIP: Token-wise Prompt Learning for Zero-shot Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2510.21171)
++ One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2601.05552)[[code]](https://github.com/gaobb/UniADet)
 ### Few-Shot AD
 
  + VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement [[arXiv 2026]](https://arxiv.org/abs/2611.02654)[[code]](https://github.com/sgstq0811/VerdictAD-Jev-AD)
@@ -1036,6 +1061,9 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + FastRef:Fast Prototype Refinement for Few-Shot Industrial Anomaly Detection [[CVPR 2026]](https://arxiv.org/abs/2506.21398)
 + ADSeeker: A Knowledge-Grounded Reasoning Framework for Industry Anomaly Detection and Reasoning [[CVPR 2026]](https://arxiv.org/abs/2508.03088)
 + CMDS-AD: Cross-Modal Dual-Stream Decoupling for Few-Shot Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2606.20300)[[code]](https://github.com/Junhaocai27/CMDS-AD)
++ GATE-AD: Graph Attention Network Encoding for Few-Shot Industrial Visual Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2603.15300)[[code]](https://github.com/gthpapadopoulos/GATE-AD)
++ DART: Domain-Agnostic Residual Transfer for Generalist Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2611.08271)[[code]](https://github.com/aqeeelmirza/DART)
++ One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2601.05552)[[code]](https://github.com/gaobb/UniADet)
 
   
 ## 3.2 Noisy AD
@@ -1188,6 +1216,8 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + Towards Active Real-to-Twin Inspection: A New Paradigm for Zero-Shot Anomaly Detection[[IEEE-CYBER 2026]](https://arxiv.org/abs/2605.25407)
 + PADFormer: Pose-agnostic Anomaly Detection from Sparse View Images [[ECCV 2026 Oral]](https://arxiv.org/abs/2608.04210)
 + IMMoE: Incomplete Multi-View Anomaly Detection via Mixture of View Experts Fusion [[ECCV 2026]](https://arxiv.org/abs/2607.19032)[[code]](https://github.com/HULEI7/IMMoE)
++ Align3D-AD: Cross-Modal Feature Alignment and Dual-Prompt Learning for Zero-shot 3D Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2605.05850)[[code]](https://github.com/Protein111/Align3D-AD)
++ FACETS: Cross-Granularity Vision–Language Modeling for 3D Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/154063)[[code]](https://github.com/infinitr0us/FACETS)
 
 ## 3.6 Continual AD
  + Towards Total Online Unsupervised Anomaly Detection and Localization in Industrial Vision [[2023]](https://arxiv.org/abs/2305.15652)
@@ -1209,6 +1239,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + DeCoFlow: Structural Decomposition of Normalizing Flows for Continual Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2606.26687)
 + Rethinking Continual Anomaly Detection on the Edge: Benchmarking Under Realistic Industrial Conditions [[ECCV 2026]](https://arxiv.org/abs/2605.24251)[[code]](https://github.com/Continue-Edge-AI-Lab/Rethinking-Continual-AD)
 + CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2607.02930)[[code]](https://github.com/WenDongyp/CL-Anomaly)
++ InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2610.15032)[[code]](https://github.com/LukaszMarcjan/InCLAD-benchmark)[[data]](https://huggingface.co/datasets/lifelonglab/inclad-benchmark)
 
 
 ## 3.7 Uniform/Multi-Class AD
@@ -1251,6 +1282,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
  + MaskAD: Parallel Masked Autoencoder for Multi-class Unsupervised Anomaly Detection [[AAAI 2026]](https://ojs.aaai.org/index.php/AAAI/article/download/38573/42535)[[code]](https://github.com/liugang-xd/MaskAD)
  + ReFP-AD: Rectified Flow Preconditioning for Energy-Based Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2608.01793)[[code]](https://github.com/CLendering/ReFP-AD)
  + HLRAD: High-dimensional Latent Representation for Unified Anomaly Detection [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/5190)
+ + An Efficient Cross-modal Feature Reconstruction Model for Multimodal Multi-class Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/153426)[[code]](https://github.com/wang1393/ECFR)
 
 ## 3.8 Logical AD
  + Beyond Dents and Scratches: Logical Constraints in Unsupervised Anomaly Detection and Localization [[IJCV 2022]](https://link.springer.com/content/pdf/10.1007/s11263-022-01578-9.pdf)
@@ -1305,19 +1337,20 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + AD-FM: Multimodal LLMs for Anomaly Detection via Multi-Stage Reasoning and Fine-Grained Reward Optimization [[AAAI 2026]](https://arxiv.org/abs/2508.04175)
 + AgentIAD: Tool-Augmented Single-Agent for Industrial Anomaly Detection [[2025]](https://arxiv.org/abs/2512.13671)
 + Judo: A Juxtaposed Domain-oriented Multimodal Reasoner for Industrial Anomaly QA [[ICLR 2026]](https://openreview.net/forum?id=XW4mROtaVb)
-+ Reason-IAD: Knowledge-Guided Dynamic Latent Reasoning for Explainable Industrial Anomaly Detection [[2026]](https://arxiv.org/abs/2602.09850)[[code]](https://github.com/chenpeng052/Reason-IAD)
++ Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning [[NeurIPS 2026]](https://arxiv.org/abs/2602.09850)[[code]](https://github.com/chenpeng052/Reason-IAD)
 + MAU-GPT: Enhancing Multi-type Industrial Anomaly Understanding via Anomaly-aware and Generalist Experts Adaptation [[AAAI 2026]](https://arxiv.org/abs/2602.07011)
 + SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment [[2026]](https://arxiv.org/abs/2507.07939)
 + IAD-Unify: A Region-Grounded Unified Model for Industrial Anomaly Segmentation, Understanding, and Generation [[2026]](https://arxiv.org/abs/2604.12440)
 + Reasoning-Driven Anomaly Detection and Localization with Image-Level Supervision [[CVPR 2026]](https://arxiv.org/abs/2603.27179)[[code]](https://github.com/YizhouJin313/ReADL)
 + MMR-AD: A Large-Scale Multimodal Dataset for Benchmarking General Anomaly Detection with Multimodal Large Language Models [[CVPR 2026]](https://arxiv.org/abs/2604.10971)[[code]](https://xcyao00.github.io/MMR-AD)
-+ M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional
-Benchmark and Framework for Industrial Anomaly Detection [[2026]](https://arxiv.org/abs/2603.00055)[[code]](https://github.com/Yanhui-Lee/M3-AD)
++ M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional Benchmark and Framework for Industrial Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2603.00055)[[project page]](https://github.com/Yanhui-Lee/M3-AD)
 + AD-Copilot: A Vision-Language Assistant for Industrial Anomaly Detection via Visual In-context Comparison [[2026]](https://arxiv.org/pdf/2603.13779)[[Code]](https://github.com/jam-cc/AD-Copilot)[[Model]](https://huggingface.co/jiang-cc/AD-Copilot)[[Demo]](https://huggingface.co/spaces/jiang-cc/AD-Copilot)
 + IndusAgent: Reinforcing Open-Vocabulary Industrial Anomaly Detection with Agentic Tools [[2026]](https://arxiv.org/abs/2605.20682)
 + AnomalyAgent: Training-Free Agentic Models for Zero-/Few-Shot Anomaly Detection [[2026]](https://arxiv.org/abs/2605.30140)[[code]](https://github.com/mala-lab/AnomalyAgent)
 + Global Logic and Local Search: Dual-Stream Multimodal In-Context Learning for Verifiable Industrial Anomaly Detection [[ECCV 2026]](https://arxiv.org/abs/2607.03817)
 + EGVLR: Evidence-Grounded Vision-Language Reinforcement for Anomaly Reasoning [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/4683)[[code]](https://github.com/leolin65/EGVLR-project)
++ AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/153593)[[project page]](https://github.com/FisherYuuri/AirIAD)
++ EvoInspect: A Unified Self-Evolving Multi-Agent Framework for Industrial Hardware Inspection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/148609)
   
 
 ## 3.10 Video IAD
@@ -1327,6 +1360,7 @@ Benchmark and Framework for Industrial Anomaly Detection [[2026]](https://arxiv.
 ## Other settings
 ### TTT binary segmentation
 + Test Time Training for Industrial Anomaly Segmentation [[2024]](https://arxiv.org/abs/2404.03743)
++ Topology-Aware Optimal Transport for Source-Free Test-Time Adaptation in Anomaly Segmentation [[NeurIPS 2026]](https://arxiv.org/abs/2601.20333)[[code]](https://github.com/alizia369/TopoOT)
 ### MoE with TTA
 + Adapted-MoE: Mixture of Experts with Test-Time Adaption for Anomaly Detection[[2024]](https://arxiv.org/abs/2409.05611)[[code coming soon]]()
 ### Adversary Attack
@@ -1459,8 +1493,7 @@ Benchmark and Framework for Industrial Anomaly Detection [[2026]](https://arxiv.
 + ADSeeker: A Knowledge-Grounded Reasoning Framework for Industry Anomaly Detection and Reasoning [[CVPR 2026]](https://arxiv.org/abs/2508.03088)
 + Omni-AD: A Large-scale and Versatile Benchmark for Industrial Anomaly Detection [[CVPR 2026]](https://cvpr.thecvf.com/virtual/2026/poster/39148)
 + Towards Open-Vocabulary Industrial Defect Understanding with a Large-Scale Multimodal Dataset [[CVPR 2026]](https://arxiv.org/abs/2512.24160)[[data]](https://ninaneon.github.io/projectpage)
-+ M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional
-Benchmark and Framework for Industrial Anomaly Detection [[2026]](https://arxiv.org/abs/2603.00055)[[code]](https://github.com/Yanhui-Lee/M3-AD)
++ M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional Benchmark and Framework for Industrial Anomaly Detection [[NeurIPS 2026]](https://arxiv.org/abs/2603.00055)[[project page]](https://github.com/Yanhui-Lee/M3-AD)
 + VID-AD: A Dataset for Image-Level Logical Anomaly Detection under Vision-Induced Distraction [[2026]](https://arxiv.org/abs/2603.13964)[[data]](https://github.com/nkthiroto/VID-AD)
 + Real-IAD MVN: A Multi-View Normal Vector Dataset and Benchmark for High-Fidelity Industrial Anomaly Detection [[CVPR 2026]](https://arxiv.org/abs/2605.07149)
 + ISP-AD: a large-scale real-world dataset for advancing industrial anomaly detection with synthetic and real defects [[JIMS 2026]](https://link.springer.com/article/10.1007/s10845-025-02778-z)[[code]](https://github.com/p4ulk/isp-ad)[[data]](https://zenodo.org/records/14911042)✨
