@@ -25,7 +25,7 @@ Keywords: anomaly detection, anomaly segmentation, industrial image, defect dete
 
 ASBench: Image Anomalies Synthesis Benchmark for Anomaly Detection [[paper]](https://arxiv.org/abs/2510.07927)
 
-A Survey on Industrial Anomalies Synthesis [[paper]](https://arxiv.org/abs/2502.16412)[[github]](https://github.com/M-3LAB/awesome-anomaly-synthesis)
+A Survey on Industrial Anomaly Synthesis [[TMLR 2026]](https://openreview.net/forum?id=f9qjl5xCVW)[[github]](https://github.com/M-3LAB/awesome-anomaly-synthesis)
 
 🔥🔥🔥 3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing [[paper]](https://www.researchsquare.com/article/rs-11314110/v1) [[github]](https://github.com/M-3LAB/awesome-3d-anomaly-detection)
 
@@ -622,6 +622,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + A Comprehensive Survey for Real-World Industrial Defect Detection: Challenges, Approaches, and Prospects [[2025]](https://www.arxiv.org/abs/2507.13378)
 + Towards High-Resolution Industrial Image Anomaly Detection [[2025]](https://arxiv.org/abs/2508.12931)[[code]](https://github.com/cnulab/HiAD)
 + ASBench: Image Anomalies Synthesis Benchmark for Anomaly Detection [[TAI 2026]](https://arxiv.org/abs/2510.07927)[[code]](https://github.com/M-3LAB/ASBench)
++ A Survey on Industrial Anomaly Synthesis [[TMLR 2026]](https://openreview.net/forum?id=f9qjl5xCVW)[[github]](https://github.com/M-3LAB/awesome-anomaly-synthesis)
 + A Survey of Recent Advances in Industrial Anomaly Detection: From Normal-Only Training to Foundation-Model Priors [[2026]](https://www.preprints.org/manuscript/202606.0719)
 + Anomaly Detection and Generation with Diffusion Models: A Survey [[TPAMI 2026]](https://ieeexplore.ieee.org/abstract/document/11718971)
 
