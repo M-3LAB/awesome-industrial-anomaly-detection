@@ -1341,6 +1341,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 + EGVLR: Evidence-Grounded Vision-Language Reinforcement for Anomaly Reasoning [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/4683)[[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7001.pdf)[[code]](https://github.com/leolin65/EGVLR-project)
 + AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/153593)[[project page]](https://github.com/FisherYuuri/AirIAD)
 + EvoInspect: A Unified Self-Evolving Multi-Agent Framework for Industrial Hardware Inspection [[NeurIPS 2026]](https://neurips.cc/virtual/2026/poster/148609)
++ UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation [[2026]](https://arxiv.org/abs/2612.50087)[[code]](https://github.com/Chihaya-Anon-chan/UniFlow-IAD)[[project page]](https://chihaya-anon-chan.github.io/UniFlow-IAD/)
   
 
 ## 3.10 Video IAD
