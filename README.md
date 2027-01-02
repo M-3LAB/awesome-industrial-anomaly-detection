@@ -740,6 +740,9 @@ Recent developments in industrial anomaly detection have reshaped method categor
  + RAID: Retrieval-Augmented Anomaly Detection [[CVPR 2026]](https://arxiv.org/abs/2602.19611)[[code]](https://github.com/Mingxiu-Cai/RAID)
 + Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization [[CVPR 2026]](https://arxiv.org/abs/2605.28428)
 + Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization [[ECCV 2026]](https://eccv.ecva.net/virtual/2026/poster/3350)[[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1084.pdf)[[code coming soon]](https://github.com/lmlpy/FDP)
++ ProCon: Projection-Consistency Memory for Training-Free Anomaly Detection [[arXiv 2026]](https://arxiv.org/abs/2607.04894)[[code]](https://github.com/jw-chae/Procon)
++ TARA: The Implicit Weights in Products of Anomaly Scores [[arXiv 2026]](https://arxiv.org/abs/2612.49874)[[code]](https://github.com/jw-chae/TARA)
++ Size Matters in Anomaly Detection, Especially for Small Defects (LiNA) [[arXiv 2026]](https://arxiv.org/abs/2612.49941)[[code]](https://github.com/jw-chae/LiNA)
 
 ### 2.1.5 Vison Language AD
 
